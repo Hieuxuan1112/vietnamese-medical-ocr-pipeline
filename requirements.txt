@@ -1,0 +1,9 @@
+paddlepaddle
+paddleocr
+pymupdf
+python-docx
+opencv-python
+numpy
+scikit-learn
+tqdm
+underthesea

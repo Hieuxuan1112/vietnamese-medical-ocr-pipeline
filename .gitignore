@@ -1,0 +1,21 @@
+# Bỏ qua các file rác của hệ thống và Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Bỏ qua các thư mục dữ liệu lớn và kết quả chạy (Giữ repo nhẹ)
+input/
+output/
+reconstructed/
+reocr_results/
+
+# Bỏ qua môi trường ảo (nếu có)
+venv/
+env/
+.env
+
+# Bỏ qua các file model nặng (nếu bạn lỡ lưu vào đây)
+*.pth
+*.bin
+*.h5
